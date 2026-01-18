@@ -8,9 +8,6 @@ html {
   font-family: "Inter", sans-serif;
 }
 
-footer {
-  font-family: "Oxanium", sans-serif !important;
-}
 
 :root {
   --white: #FFFFFF;
@@ -791,10 +788,9 @@ footer.logo {
 }
 
 .main-image-container img {
-  max-width: 100%;
-  height: auto;
+  max-width: auto;
+  height: 600px;
   aspect-ratio: 1/1;
-  border-radius: 16px;
 }
 
 /* Navigation Controls */
@@ -825,11 +821,11 @@ footer.logo {
 }
 
 .prev {
-  left: 15px;
+  left: 50px;
 }
 
 .next {
-  right: 15px;
+  right: 50px;
 }
 
 .dots-container {
@@ -1148,7 +1144,7 @@ input[type="radio"]:checked+.sub-header .selection-indicator::after {
   display: inline-block;
   width: 14px;
   height: 14px;
-  background-image: url('../images/SealCheck.svg');
+  background-image: url('assets/SealCheck.png');
   background-size: contain;
   background-repeat: no-repeat;
   margin-right: 10px;
