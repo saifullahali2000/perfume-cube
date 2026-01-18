@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <link rel="canonical" href="https://gtgperfumes.com" />
+        <!-- Required meta tags -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>GTG — Perfume</title>
+
+        <link rel="shortcut icon" href="./assets/images/GTGperfumes_OG_Image.jpg" type="image/x-icon">
+        <meta name="keywords" content="GTG, perfume, luxury fragrance, premium scent" />
+        <meta name="description" content="Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance. Crafted for those who seek to elevate their essence with purpose and sophistication.">
+
+        <meta property="og:locale" content="en_US" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="GTG Perfumes" />
+        <meta property="og:description" content="Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance. Crafted for those who seek to elevate their essence with purpose and sophistication." />
+        <meta property="og:url" content="https://gtgperfumes.com" />
+        <meta property="og:site_name" content="GTG Perfumes" />
+        <meta property="og:image" content="https://gtgperfumes.com/assets/image/GTGperfumes_OG_Image.jpg" />
+        <meta property="og:image:width" content="500" />
+        <meta property="og:image:height" content="500" />
+        <link rel="stylesheet" href="index.css" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+            integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <div class="container">
+                <a class="gradient-smooth-text logo" href="#">GTG</a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav" aria-label="Primary" id="navMenu">
+                    <a href="#">Home</a>
+                    <div class="dropdown">
+                        <button class="dropdown-toggle">Shop</button>
+                        <div class="dropdown-menu">
+                            <a href="#">All Products</a>
+                            <a href="#">New Arrivals</a>
+                        </div>
+                    </div>
+                    <a href="#">Fragrances</a>
+                    <a href="#">About Us</a>
+                    <a href="#">Blog</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="actions">
+                    <img class="search" title="Search" src="./assets/searchicon.png" alt="Search Icon">
+                    <a class="btn" href="#shop">Shop Now</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Hero section -->
+            <section class="hero">
+                <div class="hero-bg">
+                    <div class="bg-layer layer1" style="background-image:url('./assets/Background.png')"></div>
+                </div>
+                <div class="container hero-inner">
+                    <div class="headline">
+                        <span class="badge_display">
+                            <img src="./assets/Medal.png" alt="Award Badge Icon" />
+                            Awarded the best perfume in the world
+                        </span> <br />
+                        <h1 class="mt-4 mb-4">Live your best life.</h1>
+                        <div class="stats gradient-smooth-text" aria-hidden>
+                            <div class="stat">
+                                <div class="num gradient-smooth-text logo">10x</div>
+                                <div class="label">power</div>
+                            </div>
+                            <div class="stat">
+                                <div class="num gradient-smooth-text logo">9</div>
+                                <div class="label">ingredients</div>
+                            </div>
+                            <div class="stat">
+                                <div class="num gradient-smooth-text logo">20K+</div>
+                                <div class="label">happy customers</div>
+                            </div>
+                        </div>
+                        <button class="btn mt-4">Shop Now</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="product container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="gallery-container">
+                            <div class="main-image-container">
+                                <button class="nav-btn prev" id="prevBtn">&#8592;</button>
+                                <img src="./assets/image4.png" id="featured" alt="Featured GTG Perfume">
+                                <button class="nav-btn next" id="nextBtn">&#8594;</button>
+                                <div class="dots-container" id="dotsContainer"></div>
+                            </div>
+                            <div class="thumbnail-grid" id="thumbGrid">
+                                <img class="thumb active" src="./assets/image4.png"
+                                    data-full="./assets/image4.png">
+                                <img class="thumb" src="./assets/image5.png"
+                                    data-full="./assets/image5.png">
+                                <img class="thumb" src="./assets/image6.png"
+                                    data-full="./assets/image6.png">
+                                <img class="thumb" src="./assets/image7.png"
+                                    data-full="./assets/image7.png">
+                                <img class="thumb" src="./assets/image4.png"
+                                    data-full="./assets/image4.png">
+                                <img class="thumb" src="./assets/image5.png"
+                                    data-full="./assets/image5.png">
+                                <img class="thumb" src="./assets/image6.png"
+                                    data-full="./assets/image6.png">
+                                <img class="thumb" src="./assets/image7.png"
+                                    data-full="./assets/image7.png">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="subscription-container">
+                            <h2>GTG Perfumes</h2>
+                            <div class="rating-section">
+                                <div class="rating-header">
+                                    <div class="stars">
+                                        <span class="star">★</span>
+                                        <span class="star">★</span>
+                                        <span class="star">★</span>
+                                        <span class="star">★</span>
+                                        <span class="star">★</span>
+                                    </div>
+                                    <span class="rating-value">4.7 (999+ reviews)</span>
+                                </div>
+                                <p class="rating-description">
+                                    Experience the timeless allure backed by modern artistry, captured in every bottle of
+                                    our fragrance. Crafted for those who seek to elevate their essence with purpose and
+                                    sophistication.
+                                </p>
+                            </div>
+                            <div class="sub-option">
+                                <span class="mostpplr">Most Popular</span>
+                                <input type="radio" name="plan" id="single-sub" checked>
+                                <label for="single-sub" class="sub-header">
+                                    <div class="selection-indicator"></div>
+                                    <span class="plan-name">Single Subscription</span>
+                                    <span class="price">$99.99 <del>$148</del></span>
+                                </label>
+
+                                <div class="sub-content">
+                                    <div class="container">
+                                        <h2 class="section-title">Choose a Fragrance</h2>
+
+                                        <div class="fragrance-row">
+                                            <div class="card active">
+                                                <div class="badge">BEST-SELLER</div>
+                                                <label class="radio-container">
+                                                    <input type="radio" name="singleSUBfragrance" checked>
+                                                    <span class="checkmark"></span>
+                                                    <span class="label-text">Original</span>
+                                                </label>
+                                                <img src="./assets/image1.png" alt="Original Perfume">
+                                            </div>
+
+                                            <div class="card">
+                                                <label class="radio-container">
+                                                    <input type="radio" name="singleSUBfragrance">
+                                                    <span class="checkmark"></span>
+                                                    <span class="label-text">Lily</span>
+                                                </label>
+                                                <img src="./assets/image2.png" alt="Lily Perfume">
+                                            </div>
+
+                                            <div class="card">
+                                                <label class="radio-container">
+                                                    <input type="radio" name="singleSUBfragrance">
+                                                    <span class="checkmark"></span>
+                                                    <span class="label-text">Rose</span>
+                                                </label>
+                                                <img src="./assets/image8.png" alt="Rose Perfume">
+                                            </div>
+                                        </div>
+
+                                        <h2 class="section-title">What's Included:</h2>
+
+                                        <div class="included-row">
+                                            <div class="included-box">
+                                                <p class="box-header">Every 30 Days</p>
+                                                <img src="./assets/image1.png" class="main-bottle">
+                                            </div>
+
+                                            <div class="included-box wide">
+                                                <p class="box-header">One Time <span class="bold-text">(Free)</span></p>
+                                                <div class="sampler-wrap">
+                                                    <img src="./assets/image1.png">
+                                                    <img src="./assets/image2.png">
+                                                    <img src="./assets/image8.png">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <ul class="features">
+                                            <li>1 Bottle Shipped Monthly</li>
+                                            <li><strong>Free</strong> Sampler For Original, Lily And Rose Fragrances</li>
+                                            <li><strong>50% OFF Shipping</strong></li>
+                                            <li>Pause Or Cancel Anytime After 3 Months Minimum</li>
+                                            <li>28 Day Money Back Guarantee*</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="sub-option">
+                                <input type="radio" name="plan" id="double-sub">
+                                <label for="double-sub" class="sub-header">
+                                    <div class="selection-indicator"></div>
+                                    <span class="plan-name">Double Subscription</span>
+                                    <span class="price">$169.99 <del>$198</del></span>
+                                </label>
+
+                                <div class="sub-content">
+                                    <div class="container">
+                                        <h2 class="section-title">Choose a Fragrance 1</h2>
+
+                                        <div class="fragrance-row">
+                                            <div class="card active">
+                                                <div class="badge">BEST-SELLER</div>
+                                                <label class="radio-container">
+                                                    <input type="radio" name="doubleSUBfragrance1" checked>
+                                                    <span class="checkmark"></span>
+                                                    <span class="label-text">Original</span>
+                                                </label>
+                                                <img src="./assets/image1.png" alt="Original Perfume">
+                                            </div>
+
+                                            <div class="card">
+                                                <label class="radio-container">
+                                                    <input type="radio" name="doubleSUBfragrance1">
+                                                    <span class="checkmark"></span>
+                                                    <span class="label-text">Lily</span>
+                                                </label>
+                                                <img src="./assets/image2.png" alt="Lily Perfume">
+                                            </div>
+
+                                            <div class="card">
+                                                <label class="radio-container">
+                                                    <input type="radio" name="doubleSUBfragrance1">
+                                                    <span class="checkmark"></span>
+                                                    <span class="label-text">Rose</span>
+                                                </label>
+                                                <img src="./assets/image8.png" alt="Rose Perfume">
+                                            </div>
+                                        </div>
+
+                                        <h2 class="section-title">Choose a Fragrance 2</h2>
+
+                                        <div class="fragrance-row">
+                                            <div class="card active">
+                                                <div class="badge">BEST-SELLER</div>
+                                                <label class="radio-container">
+                                                    <input type="radio" name="doubleSUBfragrance2" checked>
+                                                    <span class="checkmark"></span>
+                                                    <span class="label-text">Original</span>
+                                                </label>
+                                                <img src="./assets/image1.png" alt="Original Perfume">
+                                            </div>
+
+                                            <div class="card">
+                                                <label class="radio-container">
+                                                    <input type="radio" name="doubleSUBfragrance2">
+                                                    <span class="checkmark"></span>
+                                                    <span class="label-text">Lily</span>
+                                                </label>
+                                                <img src="./assets/image2.png" alt="Lily Perfume">
+                                            </div>
+
+                                            <div class="card">
+                                                <label class="radio-container">
+                                                    <input type="radio" name="doubleSUBfragrance2">
+                                                    <span class="checkmark"></span>
+                                                    <span class="label-text">Rose</span>
+                                                </label>
+                                                <img src="./assets/image8.png" alt="Rose Perfume">
+                                            </div>
+                                        </div>
+
+                                        <h2 class="section-title">What's Included:</h2>
+
+                                        <div class="included-row">
+                                            <div class="included-box">
+                                                <p class="box-header">Every 30 Days</p>
+                                                <img src="./assets/image1.png" class="main-bottle">
+                                            </div>
+
+                                            <div class="included-box wide">
+                                                <p class="box-header">One Time <span class="bold-text">(Free)</span></p>
+                                                <div class="sampler-wrap">
+                                                    <img src="./assets/image1.png" alt="Original Perfume">
+                                                    <img src="./assets/image2.png" alt="Lily Perfume">
+                                                    <img src="./assets/image8.png" alt="Rose Perfume">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <ul class="features">
+                                            <li>1 Bottle Shipped Monthly</li>
+                                            <li><strong>Free</strong> Sampler For Original, Lily And Rose Fragrances</li>
+                                            <li><strong>50% OFF Shipping</strong></li>
+                                            <li>Pause Or Cancel Anytime After 3 Months Minimum</li>
+                                            <li>28 Day Money Back Guarantee*</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button class="btn w-100 mt-4">Add to Cart</button>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Collection section -->
+            <section class="collection" id="our-collection">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="collection-list">
+                                <div class="accordion">
+                                    <h2 class="mb-4">Our Collection</h2>
+                                    <div class="accordion-item open">
+                                        <button class="accordion-toggle" aria-expanded="true">
+                                            <span>Signature Scents</span>
+                                            <span class="icon">-</span>
+                                        </button>
+                                        <div class="accordion-panel">
+                                            <p>Discover our curated line of signature perfumes, designed to become your
+                                                daily
+                                                companion.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item">
+                                        <button class="accordion-toggle" aria-expanded="false">
+                                            <span>Signature Scents</span>
+                                            <span class="icon">+</span>
+                                        </button>
+                                        <div class="accordion-panel">
+                                            <p>Explore unique blends inspired by nature and crafted with premium
+                                                ingredients.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item">
+                                        <button class="accordion-toggle" aria-expanded="false">
+                                            <span>Signature Scents</span>
+                                            <span class="icon">+</span>
+                                        </button>
+                                        <div class="accordion-panel">
+                                            <p>Perfect for gifting — select from our elegant boxed sets and limited
+                                                editions.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item">
+                                        <button class="accordion-toggle" aria-expanded="false">
+                                            <span>Signature Scents</span>
+                                            <span class="icon">+</span>
+                                        </button>
+                                        <div class="accordion-panel">
+                                            <p>Subscribe for seasonal releases and members-only samples.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <img class="collection-preview" src="./assets/image9.png"
+                                alt="Our Collection preview" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why Goals section -->
+            <section class="goals" id="goals">
+                <div class="container">
+                    <div class="goals-inner">
+                        <div class="goal">
+                            <div class="goal-num" data-target="84">0</div>
+                            <p class="goal-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                        </div>
+                        <div class="goal">
+                            <div class="goal-num" data-target="78">0</div>
+                            <p class="goal-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                        </div>
+                        <div class="goal">
+                            <div class="goal-num" data-target="89">0</div>
+                            <p class="goal-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                        </div>
+                        <div class="goal">
+                            <div class="goal-num" data-target="90">0</div>
+                            <p class="goal-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Why Choose section -->
+            <section class="why-choose" id="whyChoose">
+                <div class="container">
+                    <div class="why-header" style="text-align:center;margin-bottom:28px">
+                        <div class="kicker">---</div>
+                        <h2>Why GTG is the #1 Choice</h2>
+                    </div>
+
+                    <div class="compare-wrap">
+                        <table class="compare">
+                            <thead>
+                                <tr>
+                                    <th class="col-feature"><b>Qualities</b></th>
+                                    <th class="col-gtg">
+                                        <div class="product-cell">
+                                            <img src="./assets/image3.png" alt="GTG perfume" />
+                                            <div class="product-name">GTG</div>
+                                        </div>
+                                    </th>
+                                    <th>
+                                        <div class="product-cell">
+                                            <img src="./assets/image4.png" alt="Arome perfume" />
+                                            <div class="product-name">Arome</div>
+                                        </div>
+                                    </th>
+                                    <th>
+                                        <div class="product-cell">
+                                            <img src="./assets/image5.png" alt="Bella perfume" />
+                                            <div class="product-name">Bella</div>
+                                        </div>
+                                    </th>
+                                    <th>
+                                        <div class="product-cell">
+                                            <img src="./assets/image6.png" alt="Daisies perfume" />
+                                            <div class="product-name">Daisies</div>
+                                        </div>
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="feature">Potency Concentration</td>
+                                    <td class="center gtg-val">10x</td>
+                                    <td class="center">1x</td>
+                                    <td class="center">1x</td>
+                                    <td class="center">10x</td>
+                                </tr>
+                                <tr>
+                                    <td class="feature">Longevity</td>
+                                    <td class="center"><img src="./assets/tick.png" alt="Tick Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/tick2.png" alt="Tick Icon"></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature">Sillage</td>
+                                    <td class="center"><img src="./assets/tick.png" alt="Tick Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature">Bottle Design Score</td>
+                                    <td class="center gtg-val">9</td>
+                                    <td class="center">5</td>
+                                    <td class="center">6</td>
+                                    <td class="center">2</td>
+                                </tr>
+                                <tr>
+                                    <td class="feature">Blend and Harmony</td>
+                                    <td class="center"><img src="./assets/tick.png" alt="Tick Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature">Skin Compatibility</td>
+                                    <td class="center"><img src="./assets/tick.png" alt="Tick Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/tick2.png" alt="Tick Icon"></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature">Scent Profile</td>
+                                    <td class="center"><img src="./assets/tick.png" alt="Tick Icon"></td>
+                                    <td class="center"><img src="./assets/tick2.png" alt="Tick Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature">Price vs. Quality</td>
+                                    <td class="center"><img src="./assets/tick.png" alt="Tick Icon"></td>
+                                    <td class="center"><img src="./assets/wrong.png" alt="Cross Icon"></td>
+                                    <td class="center"><img src="./assets/tick2.png" alt="Tick Icon"></td>
+                                    <td class="center"><img src="./assets/tick2.png" alt="Tick Icon"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="compare-cta">
+                            <button class="btn">Try It Risk-Free</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Footer Section-->
+            <footer class="site-footer dark-footer">
+                <div class="container">
+                    <a class="logo pl-3" href="#">GTG</a>
+                    <div class="container footer-grid">
+                        <div class="footer-brand">
+                            <nav class="footer-nav" aria-label="Footer">
+                                <a href="#">Home</a>
+                                <a href="#">Shop</a>
+                                <a href="#">Fragrances</a>
+                            </nav>
+                            <nav class="footer-nav" aria-label="Footer">
+                                <a href="#">About Us</a>
+                                <a href="#">Blog</a>
+                                <a href="#">Contact</a>
+                            </nav>
+                            <div class="footer-social">
+                                <div class="social-list">
+                                    <a href="#" aria-label="Facebook"><img class="social_icon"
+                                            src="./assets/Facebook.png" alt="Facebook icon">Facebook</a>
+                                    <a href="#" aria-label="Instagram"><img class="social_icon"
+                                            src="./assets/Instagram.png" alt="Instagram icon">Instagram</a>
+                                    <a href="#" aria-label="X"><img class="social_icon"
+                                            src="./assets/X.png" alt="X(Twitter) icon">X</a>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="footer-newsletter">
+                            <h3>Join our newsletter to stay up to date on features and releases.</h3>
+                            <form id="newsletterForm" class="newsletter-form">
+                                <input id="newsletterEmail" type="email" name="email" placeholder="Enter your email"
+                                    required />
+                                <button class="btn" type="submit">Subscribe</button>
+                            </form>
+                            <p class="small">By subscribing you agree to our <a href="#">Privacy Policy</a> and provide
+                                consent to receive updates from our company.</p>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
